@@ -1,0 +1,9 @@
+name: cysuo
+kind: model-provider
+version: "0.1.0"
+description: Cysuo (词元所)
+requires_env:
+  - name: CYSUO_API_KEY
+    description: Cysuo Guangzhou API key
+    url: https://cysuo.com/docs/userguide/apikey
+    secret: true
